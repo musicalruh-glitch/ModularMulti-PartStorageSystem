@@ -1,6 +1,5 @@
 ### **Modular Multi-Part Storage System**
 
-Here's a picture of the schematic:
 ---
 
 <img width="1919" height="1031" alt="Screenshot 2026-11-05 004640" src="https://github.com/user-attachments/assets/8628e34b-242a-4930-b740-7bbb8068e68b" />
